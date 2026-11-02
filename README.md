@@ -185,5 +185,5 @@ web/src/
   test/fakeApi.ts in-memory fake of the REST API served through MSW
 web/e2e/          Playwright: worker SIGKILL takeover, form enqueue, DLQ requeue
 bench/            open-loop load generator + chaos monkey + database audit
-docs/             DESIGN.md, BENCHMARKS.md, INTERVIEW.md
+docs/             DESIGN.md, BENCHMARKS.md
 ```
